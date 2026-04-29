@@ -1,0 +1,22 @@
+{
+  "name": "switch-intern-team",
+  "version": "3.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "cd client && npm install && npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "qrcode": "^1.5.3",
+    "uuid": "^9.0.1",
+    "whatsapp-web.js": "^1.23.0",
+    "ws": "^8.20.0"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+db.json
+.env
+*.log
+public/assets/
